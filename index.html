@@ -287,6 +287,135 @@
       color: var(--text);
     }
 
+
+    /* Stories View */
+    .stories-hero-card {
+      background: linear-gradient(135deg, #eff6ff 0%, #f0fdf4 100%);
+      border: 1.5px solid #bfdbfe;
+      border-radius: 18px;
+      padding: 16px;
+      margin-bottom: 14px;
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+    .stories-lang-bar {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      margin-bottom: 14px;
+    }
+    .stories-lang-btn {
+      padding: 12px 14px;
+      border-radius: 14px;
+      border: 2px solid var(--border);
+      background: var(--surface);
+      font-weight: 800;
+      font-size: 0.96rem;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      transition: all 0.18s ease;
+      color: var(--text);
+      box-shadow: var(--shadow);
+    }
+    .stories-lang-btn.active {
+      border-color: var(--primary);
+      background: #eff6ff;
+      color: #1d4ed8;
+    }
+    .stories-lang-btn.ur-btn {
+      font-family: 'Jameel Noori Nastaleeq', 'JameelNooriNastaleeq', 'Noto Nastaliq Urdu', serif;
+      font-size: 1.05rem;
+    }
+    .stories-lang-btn.ur-btn.active {
+      border-color: #0f766e;
+      background: #f0fdfa;
+      color: #0f766e;
+    }
+    .story-card {
+      background: var(--surface);
+      border: 1.5px solid var(--border);
+      border-radius: 16px;
+      padding: 14px 16px;
+      margin-bottom: 12px;
+      box-shadow: var(--shadow);
+    }
+    .story-card-head {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 8px;
+    }
+    .story-card-title {
+      font-weight: 800;
+      font-size: 1.02rem;
+      color: var(--text);
+      margin: 0;
+    }
+    .story-card-body {
+      font-size: 0.9rem;
+      line-height: 1.65;
+      color: var(--text);
+    }
+    .story-moral {
+      margin-top: 8px;
+      padding: 6px 10px;
+      border-radius: 10px;
+      background: rgba(255,255,255,0.75);
+      border: 1px solid rgba(0,0,0,0.06);
+      font-size: 0.82rem;
+      font-weight: 700;
+      color: #1e40af;
+    }
+    #storiesUrPanel {
+      font-family: 'Jameel Noori Nastaleeq', 'JameelNooriNastaleeq', 'Noto Nastaliq Urdu', 'Alvi Nastaleeq', serif;
+      direction: rtl;
+      text-align: right;
+    }
+    #storiesUrPanel .story-card-title {
+      font-size: 1.15rem;
+      line-height: 2.0;
+    }
+    #storiesUrPanel .story-card-body {
+      font-size: 1.02rem;
+      line-height: 2.15;
+    }
+    #storiesUrPanel .story-moral {
+      font-size: 0.92rem;
+      line-height: 1.95;
+      color: #0f766e;
+    }
+    .story-links-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 10px;
+      margin-top: 10px;
+    }
+    .story-ext-link {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 12px 14px;
+      border-radius: 14px;
+      background: var(--surface);
+      border: 1.5px solid var(--border);
+      text-decoration: none;
+      color: var(--text);
+      font-weight: 700;
+      font-size: 0.88rem;
+      box-shadow: var(--shadow);
+      transition: transform 0.15s ease, border-color 0.15s ease;
+    }
+    .story-ext-link:hover {
+      transform: translateY(-1px);
+      border-color: var(--primary);
+    }
+
     /* Quaid-e-Azam Nastaleeq & Pastel Topic Cards */
     #quaidView {
       font-family: 'Jameel Noori Nastaleeq', 'JameelNooriNastaleeq', 'Noto Nastaliq Urdu', 'Alvi Nastaleeq', serif;
@@ -1123,21 +1252,29 @@
           <span class="pill pill-active">Active &bull; 2026</span>
         </button>
 
-        <button class="feature-btn-card hc-rose" id="btnHomeIqbal" type="button">
-          <div class="feature-icon fi-rose" style="padding:0; overflow:hidden; flex-shrink:0;"><img src="https://upload.wikimedia.org/wikipedia/commons/4/44/Muhammad_Iqbal_in_1931.jpg" alt="Allama Iqbal" class="iqbal-portrait-thumb" onerror="this.outerHTML='&#127769;'" referrerpolicy="no-referrer"></div>
-          <div style="flex:1; min-width:0;">
-            <div class="feature-title" style="font-size:0.92rem;">Allama Iqbal</div>
-            <div class="feature-desc" style="font-size:0.74rem; margin-top:1px;">Poetry &amp; Life</div>
-          </div>
+        <button class="feature-btn-card hc-blue" id="btnHomeStories" type="button">
+          <div class="feature-icon fi-blue">&#128214;</div>
+          <div class="feature-title" style="font-size:1rem;">Stories</div>
+          <span class="pill pill-active">Urdu &bull; English</span>
         </button>
 
-        <button class="feature-btn-card hc-teal" id="btnHomeQuaid" type="button">
-          <div class="feature-icon fi-teal" style="padding:0; overflow:hidden; flex-shrink:0;"><img src="https://upload.wikimedia.org/wikipedia/commons/c/cc/Jinnah1945c.jpg" alt="Quaid-e-Azam" class="iqbal-portrait-thumb" onerror="this.outerHTML='&#11088;'" referrerpolicy="no-referrer"></div>
-          <div style="flex:1; min-width:0;">
-            <div class="feature-title" style="font-size:0.92rem;">Quaid-e-Azam</div>
-            <div class="feature-desc" style="font-size:0.74rem; margin-top:1px;">Life &amp; History</div>
-          </div>
-        </button>
+        <div style="grid-column: 1 / -1; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px;">
+          <button class="feature-btn-card hc-rose" id="btnHomeIqbal" type="button">
+            <div class="feature-icon fi-rose" style="padding:0; overflow:hidden; flex-shrink:0;"><img src="https://upload.wikimedia.org/wikipedia/commons/4/44/Muhammad_Iqbal_in_1931.jpg" alt="Allama Iqbal" class="iqbal-portrait-thumb" onerror="this.outerHTML='&#127769;'" referrerpolicy="no-referrer"></div>
+            <div style="flex:1; min-width:0;">
+              <div class="feature-title" style="font-size:0.92rem;">Allama Iqbal</div>
+              <div class="feature-desc" style="font-size:0.74rem; margin-top:1px;">Poetry &amp; Life</div>
+            </div>
+          </button>
+
+          <button class="feature-btn-card hc-teal" id="btnHomeQuaid" type="button">
+            <div class="feature-icon fi-teal" style="padding:0; overflow:hidden; flex-shrink:0;"><img src="https://upload.wikimedia.org/wikipedia/commons/c/cc/Jinnah1945c.jpg" alt="Quaid-e-Azam" class="iqbal-portrait-thumb" onerror="this.outerHTML='&#11088;'" referrerpolicy="no-referrer"></div>
+            <div style="flex:1; min-width:0;">
+              <div class="feature-title" style="font-size:0.92rem;">Quaid-e-Azam</div>
+              <div class="feature-desc" style="font-size:0.74rem; margin-top:1px;">Life &amp; History</div>
+            </div>
+          </button>
+        </div>
       </div>
 
       <div class="home-bottom-bar" style="padding:10px 12px;">
@@ -1675,6 +1812,56 @@
       </div>
     </section>
 
+    <!-- 13. STORIES VIEW (English Kids Stories & Urdu Prophet Stories) -->
+    <section id="storiesView" class="hidden" style="max-width:760px; margin:0 auto;">
+      <div class="stories-hero-card">
+        <div class="feature-icon fi-blue" style="width:52px; height:52px; font-size:1.6rem; flex-shrink:0;">&#128218;</div>
+        <div style="flex:1; min-width:0;">
+          <h2 class="section-title" style="margin:0; font-size:1.2rem;">Stories Library &bull; کہانیوں کی لائبریری</h2>
+          <div class="brand-sub" style="margin-top:3px; font-size:0.84rem;">Choose English Kids Stories or Urdu Prophet Stories (قصص الانبیاء)</div>
+        </div>
+      </div>
+
+      <div class="filter-tabs" id="storiesLangTabs" style="margin-bottom:14px;">
+        <button class="tab-btn active" data-stab="en" type="button">&#128214; English</button>
+        <button class="tab-btn" data-stab="ur" type="button" style="font-family:'Jameel Noori Nastaleeq','JameelNooriNastaleeq','Noto Nastaliq Urdu',serif; font-size:0.88rem; line-height:1.95; padding:6px 14px;">&#127769; اردو</button>
+      </div>
+
+      <!-- ENGLISH STORIES PANEL -->
+      <div id="storiesEnPanel">
+        <div id="enStoriesList" class="chapters-list" style="gap:8px;"></div>
+        <div id="enStoryReader" class="hidden story-card" style="margin-top:8px;">
+          <div class="story-card-head" style="align-items:center;">
+            <button id="btnBackEnStories" class="btn btn-outline btn-sm" type="button">&larr; Stories List</button>
+            <button id="btnSpeakEnStory" class="btn btn-outline btn-sm" type="button">&#128266; Listen</button>
+          </div>
+          <h3 id="enStoryReaderTitle" class="story-card-title" style="margin:8px 0;"></h3>
+          <div id="enStoryReaderBody" class="story-card-body" style="white-space:pre-line;"></div>
+          <div style="margin-top:12px; display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px;">
+            <span id="enStoryReaderMoral" class="story-moral" style="margin-top:0;"></span>
+            <a id="enStoryReaderSource" class="btn btn-outline btn-sm" href="https://archive.org" target="_blank" rel="noopener">Open on Archive.org &rarr;</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- URDU PROPHET STORIES PANEL -->
+      <div id="storiesUrPanel" class="hidden">
+        <div id="urStoriesList" class="chapters-list" style="gap:8px;"></div>
+        <div id="urStoryReader" class="hidden story-card" style="margin-top:8px;">
+          <div class="story-card-head" style="align-items:center;">
+            <button id="btnBackUrStories" class="btn btn-outline btn-sm" type="button">&rarr; انبیاء کرام فہرست</button>
+            <button id="btnSpeakUrStory" class="btn btn-outline btn-sm" type="button">&#128266; سنیں</button>
+          </div>
+          <h3 id="urStoryReaderTitle" class="story-card-title" style="margin:8px 0;"></h3>
+          <div id="urStoryReaderBody" class="story-card-body" style="white-space:pre-line;"></div>
+          <div style="margin-top:12px; display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px;">
+            <span id="urStoryReaderSourceLabel" class="story-moral" style="margin-top:0;"></span>
+            <a id="urStoryReaderSource" class="btn btn-outline btn-sm" href="https://www.minhajbooks.com/english/Urdu/" target="_blank" rel="noopener">منہاج بکس پر پڑھیں &larr;</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
   <!-- PERSISTENT BOTTOM NAVIGATION BAR (Every Screen) -->
   <nav id="bottomNavBar" class="bottom-nav-bar" aria-label="Bottom navigation">
     <div class="bottom-nav-inner">
@@ -1976,7 +2163,7 @@
     }
 
     // Navigation with History Stack (Previous / Home / Next on every screen)
-    const ALL_VIEWS = ["homeView", "subjectsView", "chaptersView", "quizView", "resultsView", "grammarView", "grammarLessonView", "dictionaryView", "kidsMagView", "phoolReaderView", "iqbalView", "iqbalReaderView", "quaidView"];
+    const ALL_VIEWS = ["homeView", "subjectsView", "chaptersView", "quizView", "resultsView", "grammarView", "grammarLessonView", "dictionaryView", "kidsMagView", "phoolReaderView", "iqbalView", "iqbalReaderView", "quaidView", "storiesView"];
     const navHistory = ["homeView"];
     let navHistoryIdx = 0;
 
@@ -4254,6 +4441,295 @@
         if (el && typeof speakText === "function") speakText(el.innerText, "ur-PK");
       });
     }
+
+    // === STORIES VIEW ===
+    const EN_KIDS_STORIES = [
+      {
+        title: "The Boy Who Cried Wolf",
+        source: "https://archive.org/details/treasuryofbedtim0000unse_h0o7",
+        moral: "Always tell the truth so people can trust your words.",
+        body: "High up on a sunny green hillside above a peaceful village, a young shepherd boy sat watching a flock of woolly sheep. His job was important: he had to keep the sheep safe from wild wolves and shout for help if danger ever came near. For many days, the hillside was quiet, and the boy grew bored sitting alone with only the wind and the grass.\n\nOne afternoon, he decided to play a trick just to see what would happen. Cupping his hands around his mouth, he shouted as loudly as he could, 'Wolf! Wolf! A wolf is chasing the sheep!' Down in the village, bakers dropped their loaves, farmers left their fields, and everyone ran up the steep hill carrying sticks to rescue him. When they arrived out of breath, there was no wolf anywhere — only the shepherd boy laughing behind a rock. The villagers shook their heads and walked back down.\n\nTwo days later, the boy felt bored again and shouted, 'Wolf! Wolf!' Once more, the kind villagers rushed up the hill to protect him, only to find the sheep grazing calmly and the boy giggling. 'Do not cry wolf when there is no wolf!' an elder warned sternly before everyone went home.\n\nLater that week, as the evening shadows stretched across the hill, a real grey wolf crept silently out of the dark woods and sprang toward the flock. Terrified, the boy leaped to his feet and screamed with all his might, 'Wolf! Wolf! Please help!' Down in the village, people heard his cries, but they said to one another, 'He is just playing another silly trick,' and nobody came. The wolf scattered the sheep into the trees, and the boy sat weeping in the grass, realizing too late that nobody believes a liar, even when he tells the truth."
+      },
+      {
+        title: "The Selfish Giant",
+        source: "https://archive.org/details/treasuryofbedtim0000unse_h0o7",
+        moral: "Sharing brings warmth, friendship, and joy into our lives.",
+        body: "Every afternoon on their way home from school, the village children loved to run into a wonderful garden behind an old stone castle. It was filled with soft green grass, sparkling flowers that looked like stars, and twelve peach trees that burst into pink and pearl blossoms every spring. Birds sang so sweetly in the branches that the children often stopped their games just to listen.\n\nThe garden belonged to a Giant who had been away visiting a friend for seven years. One day, the Giant came home. Seeing the children laughing on his grass, he frowned and roared in a gruff voice, 'What are you doing here? My own garden is my own garden!' The frightened children ran away, and the Giant built a tall wall all around the garden with a wooden sign that read: 'Keep Out.'\n\nSoon spring arrived across the country, bringing warm sunshine and tiny blossoms everywhere — except inside the Giant's garden. There, it stayed winter all year long. Snow covered the grass, frost painted the trees silver, and the North Wind howled around the chimney pots. 'Why is spring so late this year?' the Giant wondered sadly as he looked out his cold window.\n\nOne morning, the Giant heard a little linnet singing outside. He jumped out of bed and saw the most magical sight: children had crept in through a tiny hole in the wall and were sitting in the branches of the trees. Wherever the children climbed, the trees broke into blossoms, birds fluttered happily, and green grass peeked through the snow. Only in one far corner, a tiny boy was too small to reach the lowest branch. The Giant's heart melted. He walked quietly outside, lifted the little boy gently onto the tree, and knocked down the stone wall with a great hammer. From that day on, the children played in the garden every afternoon, and the Giant learned that a garden — and a heart — is happiest when shared."
+      },
+      {
+        title: "The Lion and the Mouse",
+        source: "https://archive.org/details/bestofmoralstori0000unse",
+        moral: "No act of kindness is ever wasted, and even a small friend can be a big help.",
+        body: "On a warm afternoon in the tall golden grass, a mighty lion lay fast asleep with his heavy head resting on his paws. Nearby, a tiny field mouse was scurrying home with a grain of wheat and accidentally ran straight across the lion's nose. Startled awake, the lion lifted his huge paw and pinned the trembling little mouse to the ground.\n\n'How dare you wake the king of the forest?' growled the lion. 'Please, Your Majesty,' squeaked the mouse, bowing low. 'I did not mean to disturb you. If you spare my life today, I promise I will never forget your kindness, and one day I may help you in return!' The lion let out a deep, rumbling laugh. The idea that a creature no bigger than his claw could ever help a strong lion seemed hilarious — yet he was in a generous mood, so he lifted his paw and let the little mouse scamper away.\n\nWeeks later, while walking through the forest at dusk, the lion stepped into a hidden hunter's trap. Thick, heavy ropes snapped tight around him like a net. He pulled and roared until the trees shook, but the stronger he struggled, the tighter the knots became. Exhausted, he thought no one in the forest could save him.\n\nSuddenly, a quiet rustle came through the leaves. Out popped the little mouse, who had heard the lion's roar from far away. 'You laughed when I promised to repay you,' said the mouse cheerfully, 'but now it is my turn!' Working quickly with its sharp little teeth, the mouse gnawed through one tough rope after another until a wide opening appeared. The mighty lion stepped free, bowed his head gently to his tiny friend, and never looked down on small creatures again."
+      },
+      {
+        title: "The Tortoise and the Hare",
+        source: "https://archive.org/details/bestofmoralstori0000unse",
+        moral: "Steady effort and humility beat overconfidence.",
+        body: "In a sunny meadow beside a forest trail, a speedy hare loved to show off how fast his long legs could carry him. Every morning he zoomed past the other animals and teased a quiet tortoise, saying, 'My goodness, how do you ever get anywhere moving at that snail's pace?' The tortoise smiled calmly and replied, 'I may be slow, my friend, but I always reach where I am going. Why don't we have a race?'\n\nThe hare burst out laughing, and the forest animals gathered along the path to watch. The fox waved a green leaf to start the race. In a flash, the hare leaped forward in giant bounds and disappeared around the bend, while the tortoise began walking at his own steady, unhurried pace.\n\nHalfway down the trail, the hare glanced back and could not even see the tortoise. 'I have plenty of time!' he chuckled. 'I might as well stretch out under this cool oak tree and take a short nap.' Soon he was fast asleep, dreaming of his trophy. Meanwhile, step by steady step, the tortoise kept moving forward — never rushing, never stopping, and never looking back.\n\nPast the shady oak tree he walked, quietly passing the sleeping hare. When the hare finally blinked awake in the late afternoon sun, he saw the tortoise just steps away from the finish ribbon! The hare dashed as fast as he could, kicking up dust, but it was too late. The cheering animals crowned the tortoise the winner, and the hare learned that steady effort always beats boasting."
+      },
+      {
+        title: "Jack and the Beanstalk",
+        source: "https://archive.org/details/treasuryofbedtim0000unse_h0o7",
+        moral: "Bravery and quick thinking help us through difficult times.",
+        body: "Jack lived with his mother in a tiny cottage at the edge of a quiet village. Times were hard, and at last they had nothing left to sell except their old milk cow. Jack's mother asked him to take the cow to the market and bring back money for food. On the way, Jack met a cheerful old man who offered five shining, colourful beans in exchange for the cow, promising they were magic.\n\nWhen Jack returned home with only five beans, his mother was deeply disappointed and tossed the beans out the window into the garden soil. That night, Jack went to sleep hungry. When he woke at sunrise, his room was strangely dark. Looking out the window, he gasped: a giant green beanstalk had sprouted overnight, twisting high into the sky until its top vanished above the white clouds!\n\nTaking a deep breath, Jack climbed up, up, up the sturdy vine until he stepped onto a misty road in the clouds leading to a towering stone castle. Inside, a kind woman warned him that a greedy giant lived there, and hid Jack inside a big copper kettle just before the giant's heavy footsteps shook the floor. After dinner, the giant counted bags of gold coins, listened to a golden harp that played sweet music by itself, and soon fell fast asleep.\n\nMoving as quietly as a shadow, Jack slipped out, picked up a bag of gold that the giant had stolen years ago from Jack's family, and hurried down the beanstalk. Later, when he returned and rescued the singing harp, the giant woke up and chased him down the vine! Jack reached the garden first, grabbed his woodcutter's axe, and chopped through the thick stem. Down tumbled the beanstalk, and Jack and his mother lived happily and comfortably ever after."
+      },
+      {
+        title: "The Bell of Justice",
+        source: "https://archive.org/details/treasuryofbedtim0000unse_h0o7",
+        moral: "True justice protects the weak, including animals who cannot speak.",
+        body: "Long ago in the peaceful town of Atri, a wise king wanted to make sure that every person — rich or poor, young or old — was treated fairly. In the center of the town square, he hung a gleaming bronze bell inside a tall wooden tower with a thick rope reaching down to the street. 'Whenever anyone suffers an injustice,' the king announced, 'ring this bell, and the judges will gather at once to make things right.'\n\nFor many years, the Bell of Justice rang whenever someone needed help, and the judges always listened carefully. Over time, the bottom of the heavy rope wore thin and frayed away until only a short piece remained, too high for a small child to reach. Until a new rope could be braided, a townsman tied a long green grapevine to the end of the rope.\n\nOne blazing hot afternoon, when every shop was shut and the streets were empty, the great bell suddenly began to clang: Ding! Dong! Ding! Dong! The judges hurried out in their robes, expecting to see a troubled citizen waiting below. Instead, they stared in amazement: standing under the tower was an old, thin, tired horse munching gently on the grapevine leaves!\n\nThe townspeople gathered around and recognized the horse. It had belonged to a wealthy knight who rode it faithfully in his youth, but when the horse grew old and weak, the selfish knight turned it out into the dusty streets to fend for itself. Deeply moved, the judges summoned the knight to the square and ordered him to build a warm stable, provide fresh hay every day, and care for his loyal horse for the rest of its life."
+      },
+      {
+        title: "Puss in Boots",
+        source: "https://archive.org/details/treasuryofbedtim0000unse_h0o7",
+        moral: "Resourcefulness and loyalty can turn small gifts into great success.",
+        body: "When an old miller passed away, he left his mill to his eldest son, his donkey to his second son, and only a clever ginger cat to his youngest son. The young man sighed, 'What good can a cat do for me?' To his surprise, the cat stood up on two legs, brushed his whiskers, and spoke calmly: 'Do not worry, master. Just buy me a pair of sturdy leather boots and a cloth sack, and you will soon see how lucky you are!'\n\nCurious, the young man agreed. Wearing his fine boots with a proud swagger, Puss set off into the woods, caught plump rabbits in his sack, and carried them straight to the royal palace. 'A gift for Your Majesty from the noble Marquis of Carabas!' he announced, bowing gracefully. The king was delighted by the clever cat and his polite gifts.\n\nOne day, hearing that the king and his daughter were taking a carriage ride along the riverbank, Puss asked his master to swim in the river while he hid his old clothes. As the royal carriage passed, Puss cried out that thieves had stolen his master's clothes! Remembering the cat's many gifts, the king immediately sent fine royal robes for the young man and invited him into the carriage.\n\nMeanwhile, Puss ran ahead to a grand castle owned by a boastful ogre who could transform into any animal. Puss flattered the ogre into turning into a giant lion, and then teased him: 'I bet you cannot shrink into something as tiny as a mouse!' To prove him wrong, the ogre turned into a mouse — and Puss pounced in a flash! Soon the king arrived at the beautiful castle, admired the young man's kindness, and welcomed him into the royal family."
+      },
+      {
+        title: "The Nightingale",
+        source: "https://archive.org/details/treasuryofbedtim0000unse_h0o7",
+        moral: "Real kindness and natural beauty are worth far more than gold and jewels.",
+        body: "In a grand palace made of shimmering porcelain, an emperor heard travelers from across the world say that the finest treasure in his kingdom was not his golden throne, but the sweet song of a tiny brown nightingale living in the forest near the sea. Surprised that he had never heard it, the emperor ordered his servants to find the bird and bring it to court.\n\nA young kitchen maid led the royal guards through the quiet woods until they found the plain little bird perched on a twig. When the nightingale sang in the palace hall, its clear, gentle notes filled the room with such peace that tears of joy rolled down the emperor's cheeks. He begged the bird to stay, and the nightingale sang for him every evening.\n\nMonths later, a sparkling gift arrived from afar: a mechanical nightingale covered in rubies and sapphires that sang a bright tune whenever someone wound its golden key. Everyone in the palace cheered for the shiny toy, and the real little bird quietly slipped out the open window back to its green forest.\n\nYears passed. The mechanical bird's springs wore out and snapped, and soon the emperor fell terribly ill, lying pale and lonely in his great bed. One silent night, when hope seemed lost, a soft melody floated through the window. The real nightingale had heard of his sadness and returned freely to sing songs of hope and spring. By morning, the emperor's strength had returned, and he promised never to cage his true friend again."
+      },
+      {
+        title: "The Little Dutch Boy",
+        source: "https://archive.org/details/treasuryofbedtim0000unse_h0o7",
+        moral: "Courage and responsibility in one young person can save many lives.",
+        body: "In a tidy town in Holland where colourful tulips bloomed beside winding canals, the land sat lower than the roaring North Sea. Keeping the ocean out were huge earthen walls called dikes, built strong and tall by the townspeople. Every child learned early how important those walls were to their safety.\n\nOne chilly autumn afternoon, young Peter went to deliver warm cakes to an old friend living near the sea wall. On his walk back home as dusk fell, he noticed the sky growing dark and the wind pushing high waves against the dike. Suddenly, he heard a faint, strange trickling sound. Looking closely at the stone base, he saw a thin stream of cold seawater leaking through a tiny hole!\n\nPeter knew immediately that even a small leak would widen quickly under the weight of the ocean and flood the entire town while families slept. He looked around for help, but the road was empty and the nearest cottage was far away. Without hesitating, Peter pressed his hand firmly into the hole, stopping the trickle at once.\n\nThe night grew freezing cold, and his arm ached terribly, yet Peter refused to let go. He sang quiet songs to stay awake and brave until the first golden rays of sunrise appeared. At dawn, a passing farmer heard Peter's weak call, raised the alarm, and villagers hurried with shovels and stones to seal the wall — cheering the brave boy whose steady hand had saved his whole town."
+      },
+      {
+        title: "The Honest Woodcutter",
+        source: "https://archive.org/details/50greatbedtimest0000unse_p6l9",
+        moral: "Honesty brings lasting respect and unexpected rewards.",
+        body: "Near a sparkling blue river at the edge of a deep forest lived a hardworking woodcutter named Thomas. He owned very little — just a small wooden hut and a sturdy iron axe with which he earned his daily bread. Every morning he walked into the woods before sunrise and worked cheerfully until afternoon.\n\nOne day, while chopping an old branch leaning over the riverbank, the wet handle slipped right out of his tired hands! Splash! His precious iron axe tumbled into the deep, rushing water and vanished from sight. Thomas sat down on a mossy rock and put his head in his hands, wondering how he could ever buy another axe to feed his family.\n\nSuddenly, the water rippled with bright light, and a gentle river spirit rose from the waves. 'Why are you so sad, good woodcutter?' it asked. Thomas explained his loss. The spirit dived beneath the surface and came back holding a gleaming axe made of solid gold. 'Is this your axe?' asked the spirit. Thomas looked at the dazzling gold and shook his head honestly: 'No, mine was just plain iron.'\n\nThe spirit dived again and returned with a shining silver axe. 'Perhaps this one is yours?' Again Thomas shook his head: 'No, thank you, mine was an old iron axe.' Finally, the spirit brought up his simple, worn iron axe. 'Yes! That is mine!' Thomas cried with joy. Delighted by his honesty, the spirit smiled and gifted him all three axes."
+      },
+      {
+        title: "The Elves and the Shoemaker",
+        source: "https://archive.org/details/50greatbedtimest0000unse_p6l9",
+        moral: "Gratitude and kindness multiply when we help one another.",
+        body: "There was once a gentle, hardworking shoemaker who had grown so poor through no fault of his own that he had only enough leather left to cut out one last pair of shoes. In the evening, he carefully cut the leather, laid it on his wooden workbench, and went to bed with a peaceful heart, trusting he would sew them in the morning.\n\nWhen he walked into his shop at dawn, he rubbed his eyes in amazement! Sitting neatly on the table was a finished pair of shoes, stitched so finely and cleanly that not a single thread was out of place. Soon a traveler stepped in, admired the craftsmanship, and paid twice the usual price — enough for the shoemaker to buy leather for two more pairs!\n\nNight after night, the shoemaker cut his leather before sleep, and every morning he found gleaming new shoes waiting on his bench. Before long, his little shop became famous, and he and his wife were no longer poor. Curious to see who was helping them, they stayed awake quietly behind a curtain one cold winter night. At midnight, two tiny, cheerful elves in ragged clothes tiptoed in, sat cross-legged on the bench, and stitched with lightning speed!\n\nSeeing the elves shivering in their thin clothes, the shoemaker's wife sewed two tiny warm coats, little shirts, and knitted socks, while the shoemaker crafted two pairs of tiny leather boots. The next night, they left the gifts on the bench instead of leather. When the elves discovered their new clothes, they danced with joy around the shop, sang a happy tune, and disappeared — leaving the grateful shoemaker prosperous forever."
+      },
+      {
+        title: "The Ant and the Grasshopper",
+        source: "https://archive.org/details/bestofmoralstori0000unse",
+        moral: "Preparing ahead in good times keeps us safe when hard times come.",
+        body: "All through the warm, golden days of summer, a busy little ant marched back and forth along the garden path carrying heavy kernels of corn and wheat to her underground storehouse. Though the sun was hot and the work was tiring, she never complained, knowing that cold winter days were only a few months away.\n\nSitting on a tall blade of green grass nearby, a cheerful grasshopper played lively tunes on his tiny fiddle. 'Why work so hard on a lovely day like this?' he called out, stretching in the sunshine. 'Come sing and dance with me! There is plenty of food everywhere.' The ant wiped her brow and replied kindly, 'I am storing food for winter, and you should do the same before the frost arrives.' The grasshopper only laughed and kept strumming.\n\nAutumn blew in with crisp winds, turning the leaves gold and red, and soon white snow blanketed the whole meadow. The trees stood bare, and the ground froze hard as stone. Shivering and hungry, the grasshopper hopped weakly to the ant's warm door and knocked softly.\n\nThe kind ant invited him inside out of the icy wind and shared a warm bowl of grain soup. As he warmed his hands by the fire, the grasshopper realized the wisdom of her summer advice, and promised that when spring returned, he would work cheerfully first and play his music afterward."
+      },
+      {
+        title: "Goldilocks and the Three Bears",
+        source: "https://archive.org/details/5minutebedtimest0000unse_q9p6",
+        moral: "Always ask permission and respect other people's homes and belongings.",
+        body: "Deep in a sunlit forest stood a cozy wooden cottage where three bears lived together: Papa Bear, Mama Bear, and little Baby Bear. One morning, Mama Bear made a big pot of sweet oat porridge for breakfast, but it was far too hot to eat right away. 'Let us take a morning walk in the woods while it cools,' Papa Bear suggested, and off they went.\n\nWhile they were away, a curious little girl named Goldilocks wandered down the forest path and spotted the pretty cottage. Without knocking or waiting for an answer, she pushed the door open and walked right inside. Smelling the warm porridge on the table, she tasted Papa Bear's big bowl — too hot! She tried Mama Bear's medium bowl — too salty! Then she tasted Baby Bear's tiny bowl — just right, and she ate it all up.\n\nFeeling tired, she sat in Papa Bear's big armchair — too hard! She tried Mama Bear's soft chair — too squishy! Then she sat in Baby Bear's little wooden chair — just right, until crunch! The chair broke right under her! Upstairs, she tested the beds until she fell fast asleep in Baby Bear's cozy little bed.\n\nSoon the three bears returned from their walk. Seeing their eaten porridge and broken chair, Baby Bear cried out, and when they tiptoed upstairs, Goldilocks woke up in a fright! She scrambled out the window and ran straight home, learning never to enter someone else's house without asking first."
+      },
+      {
+        title: "The Ugly Duckling",
+        source: "https://archive.org/details/treasuryofbedtim0000unse_h0o7",
+        moral: "Never judge anyone by how they look — everyone grows in their own time.",
+        body: "Beside a quiet pond lined with tall reeds, a mother duck sat patiently on her nest until her eggs began to crack. Out popped five fluffy yellow ducklings, chirping happily. One large egg at the end took much longer to hatch. When it finally opened, out stepped a big, awkward grey bird who looked quite different from his bright yellow brothers and sisters.\n\nEverywhere he waddled in the barnyard, the other birds teased him and called him the 'Ugly Duckling.' Sad and lonely, he wandered away from the pond across fields and marshes, hoping to find a place where he belonged. Through a long, chilly winter, a kind farmer sheltered him in a warm barn until spring sunshine returned.\n\nOne bright morning, the young bird spread his wings — which now felt surprisingly strong and wide — and flew to a crystal-clear lake in a royal garden. Gliding across the water were three graceful white swans with long curved necks. Hoping they would not chase him away, he lowered his head humbly toward the water.\n\nWhen he looked at his reflection in the clear pond, he gasped in wonder! He was no longer a clumsy grey duckling — he had grown into a magnificent white swan himself! The other swans swam over to welcome him warmly, and he realized that patience and kindness toward ourselves and others always matter most."
+      },
+      {
+        title: "Cinderella and the Glass Slipper",
+        source: "https://archive.org/details/treasuryofbedtim0000unse_h0o7",
+        moral: "Kindness and gentle patience shine brighter than wealth or pride.",
+        body: "Cinderella lived in a grand house with her proud stepmother and two selfish stepsisters, who made her sweep the floors, wash the dishes, and sleep beside the warm cinders of the fireplace. Even when treated unfairly, Cinderella stayed gentle, polite, and kind to every living creature — especially the little birds and mice in the garden.\n\nOne day, a royal invitation arrived: the Prince was hosting a grand festival at the palace! Cinderella helped her stepsisters dress in silk and ribbons, but they refused to let her come along. Sitting sadly in the garden, she was surprised by a shimmering light and her kind Fairy Godmother, who turned a pumpkin into a golden carriage, six mice into white horses, and Cinderella's ragged dress into a gown sparkling like moonlight — complete with delicate glass slippers. 'Remember,' warned the Godmother, 'return before the clock strikes midnight!'\n\nAt the palace, everyone admired Cinderella's grace and kindness, and the Prince danced with her all evening. When the palace clock began to chime twelve, Cinderella hurried down the marble steps so fast that one glass slipper slipped off her foot!\n\nThe next morning, the Prince searched the entire kingdom with the glass slipper. When he reached Cinderella's home, the stepsisters tried in vain to squeeze their feet into it, until Cinderella stepped forward gently. The glass slipper fit perfectly, and her kindness was rewarded with a happy new life."
+      },
+      {
+        title: "The Fox and the Crow",
+        source: "https://archive.org/details/bestofmoralstori0000unse",
+        moral: "Be careful of empty flattery from people who only want something from you.",
+        body: "One sunny morning in the woods, a clever black crow found a delicious wedge of yellow cheese and flew high up to a leafy branch to enjoy her breakfast in peace. Just below the tree, a hungry red fox caught the rich smell of the cheese and looked up with sparkling eyes.\n\nKnowing he could never climb the tall oak tree, the fox decided to use sweet words instead. Looking up politely, he bowed and said, 'Good morning, dear Lady Crow! How magnificent you look today! Your feathers shine like polished midnight, and your bright eyes sparkle like stars.'\n\nThe crow puffed up her chest proudly, pleased by the compliments, though she kept her beak tightly shut around the cheese. Seeing his chance, the fox continued smoothly, 'With such royal beauty, I am sure your voice must be sweeter than every bird in the forest! Oh, if only I could hear you sing just one little song!'\n\nForgetting to be careful, the flattered crow opened her beak wide to let out a loud 'Caw!' Immediately, the wedge of cheese tumbled down from the branch right into the waiting fox's paws! Gobbling it up with a sly grin, the fox called out, 'Thank you for the cheese, my friend — and remember, never trust a flatterer!'"
+      }
+    ];
+
+    const UR_PROPHET_STORIES = [
+      {
+        title: "۱۔ امام الانبیاء سیّدنا محمد مصطفی ﷺ",
+        source: "https://www.minhajbooks.com/urdu/book/The-Best-Way-of-Excellence-of-Merits-and-Virtues-of-Prophets-A-S/read/txt/btid/216/",
+        sourceLabel: "ماخذ: انبیاء و رسل علیہم السلام کے فضائل و مناقب — منہاج بکس",
+        body: "منہاج بکس کی کتاب «انبیاء و رسل علیہم السلام کے فضائل و مناقب» (فصل ۱) کے مطابق حضور نبی اکرم سیّدنا محمد مصطفی ﷺ تمام انبیاء و رسل علیہم السلام کے سردار اور خاتم النبیین ہیں۔ اللہ تعالیٰ نے آپ ﷺ کو تمام جہانوں کے لیے رحمۃٌ للعالمین بنا کر مبعوث فرمایا۔\n\nنبوت کے اعلان سے پہلے ہی مکہ مکرمہ کے لوگ آپ ﷺ کی سچائی اور دیانت داری کی وجہ سے آپ کو «الصادق» (ہمیشہ سچ بولنے والا) اور «الامین» (سب سے بڑا امانت دار) کہہ کر پکارتے تھے۔ آپ ﷺ بچوں سے بے حد شفقت فرماتے، یتیموں، مسکینوں اور کمزوروں کی مدد کرتے، جانوروں پر بھی رحم فرماتے اور پڑوسیوں کے حقوق کا خاص خیال رکھتے تھے۔\n\nآپ ﷺ کی سیرتِ طیبہ ہمیں سکھاتی ہے کہ مشکل سے مشکل وقت میں بھی صبر، عفو و درگزر، عدل و انصاف اور اخلاقِ حسنہ کا دامن کبھی نہیں چھوڑنا چاہیے۔ فتحِ مکہ کے دن جب آپ ﷺ نے اپنے بدترین دشمنوں کو بھی معاف فرما دیا تو دنیا نے رحمت و محبت کا سب سے عظیم منظر دیکھا۔"
+      },
+      {
+        title: "۲۔ ابوالبشر حضرت آدم علیہ السلام",
+        source: "https://www.minhajbooks.com/urdu/book/The-Best-Way-of-Excellence-of-Merits-and-Virtues-of-Prophets-A-S/read/txt/btid/216/",
+        sourceLabel: "ماخذ: انبیاء و رسل علیہم السلام کے فضائل و مناقب (فصل ۲) — منہاج بکس",
+        body: "منہاج بکس کی کتاب «انبیاء و رسل علیہم السلام کے فضائل و مناقب» (فصل ۲) میں حضرت آدم علیہ السلام کو «ابوالبشر» (تمام انسانوں کے والد) اور اللہ کے پہلے نبی کے طور پر بیان کیا گیا ہے۔ اللہ تعالیٰ نے آپ علیہ السلام کو مٹی سے پیدا فرمایا اور آپ کو تمام اشیاء کے اسماء (نام اور علم) عطا فرمائے۔\n\nاللہ تعالیٰ نے فرشتوں کو حکم دیا کہ حضرت آدم علیہ السلام کے شرف و علم کے احترام میں سجدۂ تعظیمی کریں، چنانچہ تمام فرشتوں نے سجدہ کیا مگر ابلیس نے تکبر کی وجہ سے انکار کر دیا۔\n\nجب حضرت آدم علیہ السلام سے بھول ہوئی تو آپ نے فوراً عاجزی کے ساتھ اللہ تعالیٰ کی بارگاہ میں توبہ و استغفار کیا اور اللہ تعالیٰ نے آپ کی توبہ قبول فرمائی۔ آپ کی حیاتِ مبارکہ سے ہمیں علم کی قدر، تکبر سے بچنے اور غلطی پر فوراً اللہ سے معافی مانگنے کا درس ملتا ہے۔"
+      },
+      {
+        title: "۳۔ حضرت ادریس علیہ السلام",
+        source: "https://www.minhajbooks.com/urdu/book/The-Best-Way-of-Excellence-of-Merits-and-Virtues-of-Prophets-A-S/read/txt/btid/216/",
+        sourceLabel: "ماخذ: انبیاء و رسل علیہم السلام کے فضائل و مناقب (فصل ۳) — منہاج بکس",
+        body: "منہاج بکس کی کتاب «انبیاء و رسل علیہم السلام کے فضائل و مناقب» (فصل ۳) میں حضرت ادریس علیہ السلام کے بلند مقام اور فضائل کا بیان ہے۔ آپ علیہ السلام حضرت آدم علیہ السلام کے بعد ابتدائی انبیاء کرام میں سے تھے اور اللہ تعالیٰ نے آپ کو نہایت بلند مرتبہ (مکاناً علیاً) عطا فرمایا۔\n\nقرآنِ حکیم اور احادیث کی روشنی میں حضرت ادریس علیہ السلام سچے نبی، صدیق اور عبادت گزار تھے۔ آپ نے لوگوں کو نیکی، علم، لکھنے پڑھنے اور اللہ کی عبادت کی تعلیم دی۔ معراج کی شب حضور نبی اکرم ﷺ کی حضرت ادریس علیہ السلام سے چوتھے آسمان پر ملاقات بھی ہوئی۔"
+      },
+      {
+        title: "۴۔ حضرت نوح علیہ السلام",
+        source: "https://www.minhajbooks.com/urdu/book/The-Best-Way-of-Excellence-of-Merits-and-Virtues-of-Prophets-A-S/read/txt/btid/216/",
+        sourceLabel: "ماخذ: انبیاء و رسل علیہم السلام کے فضائل و مناقب (فصل ۴) — منہاج بکس",
+        body: "منہاج بکس کی کتاب «انبیاء و رسل علیہم السلام کے فضائل و مناقب» (فصل ۴) کے مطابق حضرت نوح علیہ السلام اولوالعزم رسولوں میں سے ہیں۔ آپ نے ساڑھے نو سو سال تک اپنی قوم کو نہایت صبر اور حکمت کے ساتھ ایک اللہ کی عبادت کی دعوت دی۔\n\nجب قوم کی اکثریت نے ضد اور نافرمانی کی تو اللہ تعالیٰ کے حکم سے آپ نے ایک بڑی کشتی تیار کی۔ طوفانِ عظیم کے وقت اللہ تعالیٰ نے حضرت نوح علیہ السلام اور ان پر ایمان لانے والوں کو کشتی میں سوار کر کے محفوظ فرمایا اور نافرمان غرق ہو گئے۔ آپ کی سیرت ہمیں دعوتِ حق میں صبر اور اللہ کی نصرت پر کامل یقین سکھاتی ہے۔"
+      },
+      {
+        title: "۵۔ حضرت ابراہیم خلیل اللہ علیہ السلام",
+        source: "https://www.minhajbooks.com/urdu/book/The-Best-Way-of-Excellence-of-Merits-and-Virtues-of-Prophets-A-S/read/txt/btid/4720/",
+        sourceLabel: "ماخذ: انبیاء و رسل علیہم السلام کے فضائل و مناقب (فصل ۶) — منہاج بکس",
+        body: "منہاج بکس کی کتاب «انبیاء و رسل علیہم السلام کے فضائل و مناقب» (فصل ۶) میں صحیح بخاری، صحیح مسلم، ترمذی اور مستدرک حاکم کی احادیث کے حوالے سے حضرت ابراہیم علیہ السلام کے عظیم مناقب بیان کیے گئے ہیں:\n\n• آپ کا لقب «خلیل اللہ» (اللہ کے دوست) اور «خیر البریۃ» (مخلوق میں سب سے بہتر) ہے۔ احادیث میں آیا ہے کہ روزِ قیامت سب سے پہلے حضرت ابراہیم علیہ السلام کو لباس پہنایا جائے گا اور جنت میں ان کے لیے موتیوں کا محل تیار کیا گیا ہے۔\n\n• جب نمرود نے آپ کو آگ میں ڈالا تو اللہ تعالیٰ نے آپ کے لیے آگ کو ٹھنڈا اور سلامتی والا بنا دیا، کیونکہ آپ دین کی ہر آزمائش پر پورے اترے۔\n\n• جب آپ نے بیت اللہ (خانہ کعبہ) کی تعمیر مکمل فرمائی تو اللہ کے حکم سے لوگوں میں حج کی ندا دی، اور پتھروں، درختوں اور مٹی تک نے اس پکار پر «لبّیک اللّٰھمّ لبّیک» کہا۔"
+      },
+      {
+        title: "۶۔ حضرت اسماعیل ذبیح اللہ علیہ السلام",
+        source: "https://www.minhajbooks.com/urdu/book/The-Best-Way-of-Excellence-of-Merits-and-Virtues-of-Prophets-A-S/read/txt/btid/216/",
+        sourceLabel: "ماخذ: انبیاء و رسل علیہم السلام کے فضائل و مناقب (فصل ۷) — منہاج بکس",
+        body: "منہاج بکس کی کتاب «انبیاء و رسل علیہم السلام کے فضائل و مناقب» (فصل ۷) میں حضرت اسماعیل ذبیح اللہ علیہ السلام کے صبر، اطاعت اور فضائل کا بیان ہے۔ آپ حضرت ابراہیم علیہ السلام کے فرزندِ ارجمند اور وعدے کے سچے نبی تھے۔\n\nمکہ کی بے آب و گیاہ وادی میں اللہ کے حکم سے صبر کیا اور آپ کے قدموں تلے زمزم کا مبارک چشمہ جاری ہوا۔ جب اللہ کے حکم کی تعمیل میں آزمائش آئی تو آپ نے والدِ گرامی حضرت ابراہیم علیہ السلام سے عرض کیا کہ اللہ کا حکم بجا لائیں، ان شاء اللہ آپ مجھے صبر کرنے والوں میں سے پائیں گے۔ آپ نے اپنے والد کے ساتھ مل کر خانہ کعبہ کی تعمیر میں بھی حصہ لیا۔"
+      },
+      {
+        title: "۷۔ حضرت یوسف علیہ السلام",
+        source: "https://www.minhajbooks.com/urdu/book/The-Best-Way-of-Excellence-of-Merits-and-Virtues-of-Prophets-A-S/read/txt/btid/216/",
+        sourceLabel: "ماخذ: انبیاء و رسل علیہم السلام کے فضائل و مناقب (فصل ۱۰) — منہاج بکس",
+        body: "منہاج بکس کی کتب «انبیاء و رسل علیہم السلام کے فضائل و مناقب» (فصل ۱۰) اور «سیرۃ الرسول ﷺ» کے مطابق حضرت یوسف علیہ السلام حضرت یعقوب علیہ السلام کے بیٹے اور نہایت حسین، صابر اور امانت دار نبی تھے۔\n\nبچپن میں بھائیوں کے حسد کی وجہ سے کنویں میں ڈالے جانے سے لے کر مصر کے قید خانے تک آپ نے ہر آزمائش میں اللہ پر بھروسہ رکھا۔ اللہ تعالیٰ نے آپ کو خوابوں کی تعبیر کا علم عطا فرمایا اور مصر کے خزانوں کا امین و حکمران بنایا۔\n\nجب قحط کے دنوں میں آپ کے بھائی غلہ لینے مصر آئے اور انہیں حقیقت معلوم ہوئی تو حضرت یوسف علیہ السلام نے بدلہ لینے کے بجائے فرمایا کہ آج تم پر کوئی ملامت نہیں، اللہ تمہیں معاف فرمائے۔ یہ عفو و درگزر کی بے مثال مثال ہے۔"
+      },
+      {
+        title: "۸۔ حضرت ایوب علیہ السلام",
+        source: "https://www.minhajbooks.com/urdu/book/The-Best-Way-of-Excellence-of-Merits-and-Virtues-of-Prophets-A-S/read/txt/btid/216/",
+        sourceLabel: "ماخذ: انبیاء و رسل علیہم السلام کے فضائل و مناقب (فصل ۱۱) — منہاج بکس",
+        body: "منہاج بکس کی کتاب «انبیاء و رسل علیہم السلام کے فضائل و مناقب» (فصل ۱۱) میں حضرت ایوب علیہ السلام کو صبر و شکر کے عظیم پیکر کے طور پر بیان کیا گیا ہے۔\n\nاللہ تعالیٰ نے آپ کو مال، اولاد اور طویل بیماری کے ذریعے آزمایا، مگر آپ کی زبان پر ہمیشہ اللہ کا شکر اور ذکر جاری رہا۔ جب آپ نے نہایت عاجزی سے اللہ کے حضور دعا فرمائی کہ «بے شک مجھے تکلیف پہنچی ہے اور تو سب رحم کرنے والوں سے بڑھ کر رحم کرنے والا ہے» تو اللہ تعالیٰ نے آپ کو شفا، صحت اور پہلے سے بڑھ کر نعمتیں عطا فرمائیں۔"
+      },
+      {
+        title: "۹۔ حضرت یونس علیہ السلام",
+        source: "https://www.minhajbooks.com/urdu/book/The-Best-Way-of-Excellence-of-Merits-and-Virtues-of-Prophets-A-S/read/txt/btid/216/",
+        sourceLabel: "ماخذ: انبیاء و رسل علیہم السلام کے فضائل و مناقب (فصل ۱۲) — منہاج بکس",
+        body: "منہاج بکس کی کتاب «انبیاء و رسل علیہم السلام کے فضائل و مناقب» (فصل ۱۲) میں حضرت یونس علیہ السلام کے فضائل اور دعا کا بیان ہے۔ سمندری سفر کے دوران جب آپ ایک بڑی مچھلی کے پیٹ میں چلے گئے تو گہرے اندھیروں میں آپ نے اللہ تعالیٰ کو پکارا: «لَا إِلٰهَ إِلَّا أَنتَ سُبْحَانَكَ إِنِّي كُنتُ مِنَ الظَّالِمِينَ»۔\n\nاللہ تعالیٰ نے آپ کی یہ تسبیح اور دعا قبول فرمائی اور مچھلی کو حکم دیا کہ وہ آپ کو صحیح سلامت ساحل پر پہنچا دے۔ حضور ﷺ نے فرمایا کہ جو مسلمان بھی کسی مصیبت میں اس دعا کے ذریعے اللہ کو پکارتا ہے، اللہ اس کی دعا قبول فرماتا ہے۔"
+      },
+      {
+        title: "۱۰۔ حضرت موسیٰ کلیم اللہ علیہ السلام",
+        source: "https://www.minhajbooks.com/urdu/book/The-Best-Way-of-Excellence-of-Merits-and-Virtues-of-Prophets-A-S/read/txt/btid/216/",
+        sourceLabel: "ماخذ: انبیاء و رسل علیہم السلام کے فضائل و مناقب (فصل ۱۴) — منہاج بکس",
+        body: "منہاج بکس کی کتب «انبیاء و رسل علیہم السلام کے فضائل و مناقب» (فصل ۱۴) اور «سیرۃ الرسول ﷺ» میں حضرت موسیٰ کلیم اللہ علیہ السلام کے فضائل بیان کیے گئے ہیں۔ اللہ تعالیٰ نے آپ کو کوہِ طور پر ہم کلامی کا شرف بخشا اور تورات عطا فرمائی۔\n\nفرعون بنی اسرائیل پر شدید ظلم کرتا تھا۔ حضرت موسیٰ علیہ السلام اور آپ کے بھائی حضرت ہارون علیہ السلام نے حق کا پیغام پہنچایا۔ جب فرعون نے آپ کا پیچھا کیا تو اللہ کے حکم سے حضرت موسیٰ علیہ السلام نے عصا دریائے نیل پر مارا، دریا میں راستے کھل گئے اور بنی اسرائیل نجات پا گئے جبکہ ظالم فرعون ڈوب گیا۔"
+      },
+      {
+        title: "۱۱۔ حضرت داود و حضرت سلیمان علیہما السلام",
+        source: "https://www.minhajbooks.com/urdu/book/The-Best-Way-of-Excellence-of-Merits-and-Virtues-of-Prophets-A-S/read/txt/btid/216/",
+        sourceLabel: "ماخذ: انبیاء و رسل علیہم السلام کے فضائل و مناقب (فصل ۱۶–۱۷) — منہاج بکس",
+        body: "منہاج بکس کی کتاب «انبیاء و رسل علیہم السلام کے فضائل و مناقب» (فصل ۱۶ اور ۱۷) میں حضرت داود علیہ السلام اور ان کے فرزند حضرت سلیمان علیہ السلام کے مناقب کا بیان ہے۔\n\n• حضرت داود علیہ السلام کو احادیث میں «اعبد الناس» (سب سے بڑھ کر عبادت گزار) فرمایا گیا۔ اللہ نے آپ کو زبور عطا فرمائی اور آپ کے لیے لوہا نرم کر دیا تھا۔\n\n• حضرت سلیمان علیہ السلام کو اللہ تعالیٰ نے عظیم سلطنت کے ساتھ پرندوں، چیونٹیوں اور ہواؤں کو سمجھنے اور مسخر کرنے کا علم بخشا۔ جب آپ نے ایک چیونٹی کی بات سنی تو مسکرا کر اللہ کا شکر ادا کیا کہ اتنی نعمتوں کے باوجود عاجزی اور شکر گزاری ہی اصل کامیابی ہے۔"
+      },
+      {
+        title: "۱۲۔ حضرت عیسیٰ روح اللہ علیہ السلام",
+        source: "https://www.minhajbooks.com/urdu/book/The-Best-Way-of-Excellence-of-Merits-and-Virtues-of-Prophets-A-S/read/txt/btid/216/",
+        sourceLabel: "ماخذ: انبیاء و رسل علیہم السلام کے فضائل و مناقب (فصل ۱۹) — منہاج بکس",
+        body: "منہاج بکس کی کتاب «انبیاء و رسل علیہم السلام کے فضائل و مناقب» (فصل ۱۹) میں حضرت عیسیٰ روح اللہ علیہ السلام کے بلند فضائل بیان کیے گئے ہیں۔ آپ حضرت مریم علیہا السلام کے فرزند اور اللہ کے برگزیدہ رسول تھے، جنہیں اللہ تعالیٰ نے انجیل عطا فرمائی۔\n\nآپ نے پیدائش کے وقت جھولے ہی میں اللہ کے اذن سے کلام فرمایا اور بنی اسرائیل کو توحید، رحم دلی، عبادت اور اپنے بعد آنے والے عظیم نبی حضرت احمد مجتبیٰ ﷺ کی بشارت دی۔ آپ کی سیرت ہمیں سادگی، محبت اور حق گوئی کی تعلیم دیتی ہے۔"
+      }
+    ];
+
+    function renderEnStoriesList() {
+      const list = $("enStoriesList");
+      const reader = $("enStoryReader");
+      if (!list) return;
+      list.innerHTML = "";
+      if (reader) reader.classList.add("hidden");
+      list.classList.remove("hidden");
+      EN_KIDS_STORIES.forEach((st, idx) => {
+        const btn = document.createElement("button");
+        btn.type = "button";
+        btn.className = "chapter-card";
+        btn.style.cssText = "width:100%; text-align:left; cursor:pointer; display:flex; align-items:center; justify-content:space-between; padding:12px 14px;";
+        btn.innerHTML = `<div style="min-width:0;"><div style="font-weight:800; font-size:0.95rem; color:var(--text);">${idx + 1}. ${st.title}</div><div style="font-size:0.76rem; color:var(--muted); margin-top:2px;">${st.moral}</div></div><span style="font-weight:700; color:var(--primary); font-size:0.85rem; flex-shrink:0;">Read &rarr;</span>`;
+        btn.addEventListener("click", () => openEnStory(idx));
+        list.appendChild(btn);
+      });
+    }
+
+    function openEnStory(idx) {
+      const st = EN_KIDS_STORIES[idx];
+      if (!st) return;
+      if ($("enStoriesList")) $("enStoriesList").classList.add("hidden");
+      if ($("enStoryReader")) $("enStoryReader").classList.remove("hidden");
+      if ($("enStoryReaderTitle")) $("enStoryReaderTitle").textContent = st.title;
+      if ($("enStoryReaderBody")) $("enStoryReaderBody").textContent = st.body;
+      if ($("enStoryReaderMoral")) $("enStoryReaderMoral").textContent = "Moral: " + st.moral;
+      if ($("enStoryReaderSource")) $("enStoryReaderSource").href = st.source;
+    }
+
+    if ($("btnBackEnStories")) {
+      $("btnBackEnStories").addEventListener("click", () => {
+        if (window.speechSynthesis) window.speechSynthesis.cancel();
+        if ($("enStoryReader")) $("enStoryReader").classList.add("hidden");
+        if ($("enStoriesList")) $("enStoriesList").classList.remove("hidden");
+      });
+    }
+    if ($("btnSpeakEnStory")) {
+      $("btnSpeakEnStory").addEventListener("click", () => {
+        const t = $("enStoryReaderTitle")?.textContent || "";
+        const b = $("enStoryReaderBody")?.textContent || "";
+        if (typeof speakText === "function") speakText(t + ". " + b, "en-US");
+      });
+    }
+
+    function renderUrStoriesList() {
+      const list = $("urStoriesList");
+      const reader = $("urStoryReader");
+      if (!list) return;
+      list.innerHTML = "";
+      if (reader) reader.classList.add("hidden");
+      list.classList.remove("hidden");
+      UR_PROPHET_STORIES.forEach((st, idx) => {
+        const btn = document.createElement("button");
+        btn.type = "button";
+        btn.className = "chapter-card";
+        btn.style.cssText = "width:100%; text-align:right; direction:rtl; cursor:pointer; display:flex; align-items:center; justify-content:space-between; padding:12px 14px; font-family:'Jameel Noori Nastaleeq','JameelNooriNastaleeq','Noto Nastaliq Urdu',serif;";
+        btn.innerHTML = `<div style="min-width:0;"><div style="font-weight:800; font-size:1.08rem; line-height:2.0; color:var(--text);">${st.title}</div><div style="font-size:0.82rem; line-height:1.8; color:var(--muted);">${st.sourceLabel}</div></div><span style="font-weight:700; color:#0f766e; font-size:0.9rem; flex-shrink:0;">پڑھیں &larr;</span>`;
+        btn.addEventListener("click", () => openUrStory(idx));
+        list.appendChild(btn);
+      });
+    }
+
+    function openUrStory(idx) {
+      const st = UR_PROPHET_STORIES[idx];
+      if (!st) return;
+      if ($("urStoriesList")) $("urStoriesList").classList.add("hidden");
+      if ($("urStoryReader")) $("urStoryReader").classList.remove("hidden");
+      if ($("urStoryReaderTitle")) $("urStoryReaderTitle").textContent = st.title;
+      if ($("urStoryReaderBody")) $("urStoryReaderBody").textContent = st.body;
+      if ($("urStoryReaderSourceLabel")) $("urStoryReaderSourceLabel").textContent = st.sourceLabel;
+      if ($("urStoryReaderSource")) $("urStoryReaderSource").href = st.source;
+    }
+
+    if ($("btnBackUrStories")) {
+      $("btnBackUrStories").addEventListener("click", () => {
+        if (window.speechSynthesis) window.speechSynthesis.cancel();
+        if ($("urStoryReader")) $("urStoryReader").classList.add("hidden");
+        if ($("urStoriesList")) $("urStoriesList").classList.remove("hidden");
+      });
+    }
+    if ($("btnSpeakUrStory")) {
+      $("btnSpeakUrStory").addEventListener("click", () => {
+        const t = $("urStoryReaderTitle")?.textContent || "";
+        const b = $("urStoryReaderBody")?.textContent || "";
+        if (typeof speakText === "function") speakText(t + ". " + b, "ur-PK");
+      });
+    }
+
+    if ($("btnHomeStories")) {
+      $("btnHomeStories").addEventListener("click", () => {
+        renderEnStoriesList();
+        renderUrStoriesList();
+        showView("storiesView");
+      });
+    }
+    document.querySelectorAll("#storiesLangTabs .tab-btn").forEach(btn => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll("#storiesLangTabs .tab-btn").forEach(b => b.classList.remove("active"));
+        btn.classList.add("active");
+        const tab = btn.dataset.stab || "en";
+        if ($("storiesEnPanel")) $("storiesEnPanel").classList.toggle("hidden", tab !== "en");
+        if ($("storiesUrPanel")) $("storiesUrPanel").classList.toggle("hidden", tab !== "ur");
+      });
+    });
+    document.querySelectorAll(".story-speak-btn").forEach(btn => {
+      btn.addEventListener("click", () => {
+        const card = btn.closest(".story-card");
+        if (!card || typeof speakText !== "function") return;
+        const title = card.querySelector(".story-card-title")?.innerText || "";
+        const body = card.querySelector(".story-card-body")?.innerText || "";
+        speakText(title + ". " + body, btn.dataset.lang || "en-US");
+      });
+    });
 
     renderIqbalPoems("All", "");
 
