@@ -292,12 +292,12 @@
     .stories-hero-card {
       background: linear-gradient(135deg, #eff6ff 0%, #f0fdf4 100%);
       border: 1.5px solid #bfdbfe;
-      border-radius: 18px;
-      padding: 16px;
-      margin-bottom: 14px;
+      border-radius: 14px;
+      padding: 10px 12px;
+      margin-bottom: 10px;
       display: flex;
       align-items: center;
-      gap: 14px;
+      gap: 10px;
     }
     .stories-lang-bar {
       display: grid;
@@ -352,22 +352,22 @@
     }
     .story-card-title {
       font-weight: 800;
-      font-size: 1.02rem;
+      font-size: 1.15rem;
       color: var(--text);
       margin: 0;
     }
     .story-card-body {
-      font-size: 0.9rem;
-      line-height: 1.65;
+      font-size: 1.06rem;
+      line-height: 1.78;
       color: var(--text);
     }
     .story-moral {
-      margin-top: 8px;
-      padding: 6px 10px;
+      margin-top: 10px;
+      padding: 8px 11px;
       border-radius: 10px;
       background: rgba(255,255,255,0.75);
       border: 1px solid rgba(0,0,0,0.06);
-      font-size: 0.82rem;
+      font-size: 0.9rem;
       font-weight: 700;
       color: #1e40af;
     }
@@ -377,16 +377,16 @@
       text-align: right;
     }
     #storiesUrPanel .story-card-title {
-      font-size: 1.15rem;
-      line-height: 2.0;
+      font-size: 1.34rem;
+      line-height: 2.1;
     }
     #storiesUrPanel .story-card-body {
-      font-size: 1.02rem;
-      line-height: 2.15;
+      font-size: 1.24rem;
+      line-height: 2.3;
     }
     #storiesUrPanel .story-moral {
-      font-size: 0.92rem;
-      line-height: 1.95;
+      font-size: 1.04rem;
+      line-height: 2.05;
       color: #0f766e;
     }
     .story-links-grid {
@@ -1689,8 +1689,6 @@
       </div>
     </section>
 
-  </div>
-
     <!-- 12. QUAID-E-AZAM BIOGRAPHY & GALLERY VIEW -->
     <section id="quaidView" class="hidden" style="max-width:760px; margin:0 auto;">
       <div class="quaid-hero-card">
@@ -1815,10 +1813,10 @@
     <!-- 13. STORIES VIEW (English Kids Stories & Urdu Prophet Stories) -->
     <section id="storiesView" class="hidden" style="max-width:760px; margin:0 auto;">
       <div class="stories-hero-card">
-        <div class="feature-icon fi-blue" style="width:52px; height:52px; font-size:1.6rem; flex-shrink:0;">&#128218;</div>
+        <div class="feature-icon fi-blue" style="width:38px; height:38px; font-size:1.2rem; flex-shrink:0;">&#128218;</div>
         <div style="flex:1; min-width:0;">
-          <h2 class="section-title" style="margin:0; font-size:1.2rem;">Stories Library &bull; کہانیوں کی لائبریری</h2>
-          <div class="brand-sub" style="margin-top:3px; font-size:0.84rem;">Choose English Kids Stories or Urdu Prophet Stories (قصص الانبیاء)</div>
+          <h2 class="section-title" style="margin:0; font-size:1.05rem; line-height:1.3;">Stories &bull; کہانیاں</h2>
+          <div class="brand-sub" style="margin-top:2px; font-size:0.78rem;">English Kids Stories &amp; Urdu Prophet Stories</div>
         </div>
       </div>
 
@@ -1861,6 +1859,7 @@
         </div>
       </div>
     </section>
+  </div>
 
   <!-- PERSISTENT BOTTOM NAVIGATION BAR (Every Screen) -->
   <nav id="bottomNavBar" class="bottom-nav-bar" aria-label="Bottom navigation">
@@ -4629,7 +4628,7 @@
         btn.type = "button";
         btn.className = "chapter-card";
         btn.style.cssText = "width:100%; text-align:left; cursor:pointer; display:flex; align-items:center; justify-content:space-between; padding:12px 14px;";
-        btn.innerHTML = `<div style="min-width:0;"><div style="font-weight:800; font-size:0.95rem; color:var(--text);">${idx + 1}. ${st.title}</div><div style="font-size:0.76rem; color:var(--muted); margin-top:2px;">${st.moral}</div></div><span style="font-weight:700; color:var(--primary); font-size:0.85rem; flex-shrink:0;">Read &rarr;</span>`;
+        btn.innerHTML = `<div style="min-width:0;"><div style="font-weight:800; font-size:1.02rem; color:var(--text);">${idx + 1}. ${st.title}</div><div style="font-size:0.84rem; color:var(--muted); margin-top:2px;">${st.moral}</div></div><span style="font-weight:700; color:var(--primary); font-size:0.85rem; flex-shrink:0;">Read &rarr;</span>`;
         btn.addEventListener("click", () => openEnStory(idx));
         list.appendChild(btn);
       });
@@ -4673,7 +4672,7 @@
         btn.type = "button";
         btn.className = "chapter-card";
         btn.style.cssText = "width:100%; text-align:right; direction:rtl; cursor:pointer; display:flex; align-items:center; justify-content:space-between; padding:12px 14px; font-family:'Jameel Noori Nastaleeq','JameelNooriNastaleeq','Noto Nastaliq Urdu',serif;";
-        btn.innerHTML = `<div style="min-width:0;"><div style="font-weight:800; font-size:1.08rem; line-height:2.0; color:var(--text);">${st.title}</div><div style="font-size:0.82rem; line-height:1.8; color:var(--muted);">${st.sourceLabel}</div></div><span style="font-weight:700; color:#0f766e; font-size:0.9rem; flex-shrink:0;">پڑھیں &larr;</span>`;
+        btn.innerHTML = `<div style="min-width:0;"><div style="font-weight:800; font-size:1.2rem; line-height:2.05; color:var(--text);">${st.title}</div><div style="font-size:0.92rem; line-height:1.8; color:var(--muted);">${st.sourceLabel}</div></div><span style="font-weight:700; color:#0f766e; font-size:0.9rem; flex-shrink:0;">پڑھیں &larr;</span>`;
         btn.addEventListener("click", () => openUrStory(idx));
         list.appendChild(btn);
       });
