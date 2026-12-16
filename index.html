@@ -1848,7 +1848,6 @@
         <div id="urStoryReader" class="hidden story-card" style="margin-top:8px;">
           <div class="story-card-head" style="align-items:center;">
             <button id="btnBackUrStories" class="btn btn-outline btn-sm" type="button">&rarr; انبیاء کرام فہرست</button>
-            <button id="btnSpeakUrStory" class="btn btn-outline btn-sm" type="button">&#128266; سنیں</button>
           </div>
           <h3 id="urStoryReaderTitle" class="story-card-title" style="margin:8px 0;"></h3>
           <div id="urStoryReaderBody" class="story-card-body" style="white-space:pre-line;"></div>
@@ -4696,13 +4695,7 @@
         if ($("urStoriesList")) $("urStoriesList").classList.remove("hidden");
       });
     }
-    if ($("btnSpeakUrStory")) {
-      $("btnSpeakUrStory").addEventListener("click", () => {
-        const t = $("urStoryReaderTitle")?.textContent || "";
-        const b = $("urStoryReaderBody")?.textContent || "";
-        if (typeof speakText === "function") speakText(t + ". " + b, "ur-PK");
-      });
-    }
+
 
     if ($("btnHomeStories")) {
       $("btnHomeStories").addEventListener("click", () => {
