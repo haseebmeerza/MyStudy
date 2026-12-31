@@ -31,3 +31,4 @@ input,textarea,[contenteditable]{-webkit-user-select:text;user-select:text}
 ''' % (svg,C)
 k=h.rindex('</body>'); h=h[:k]+tail+h[k:]
 open(p,'w',encoding='utf-8',newline='').write(h)
+# rerun
