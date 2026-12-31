@@ -6,12 +6,13 @@
 <meta name="copyright" content="(c) 2026 Haseeb Mirza">
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>index.html</title>
+  <title>MyStudy</title>
+  <meta property="og:title" content="MyStudy" />
   <meta name="theme-color" content="#2563eb" />
   <meta name="mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="default" />
-  <meta name="apple-mobile-web-app-title" content="My class" />
+  <meta name="apple-mobile-web-app-title" content="MyStudy" />
   <link id="appIconLink" rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%232563eb'/%3E%3Cstop offset='100%25' stop-color='%230ea5e9'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='512' height='512' rx='112' fill='url(%23g)'/%3E%3Ctext x='256' y='315' font-family='Arial,sans-serif' font-size='210' font-weight='800' fill='white' text-anchor='middle'%3EMC%3C/text%3E%3C/svg%3E" />
   <link rel="apple-touch-icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%232563eb'/%3E%3Cstop offset='100%25' stop-color='%230ea5e9'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='512' height='512' rx='112' fill='url(%23g)'/%3E%3Ctext x='256' y='315' font-family='Arial,sans-serif' font-size='210' font-weight='800' fill='white' text-anchor='middle'%3EMC%3C/text%3E%3C/svg%3E" />
   <link id="pwaManifestLink" rel="manifest" />
@@ -1212,12 +1213,12 @@
       <div class="brand" id="brandHomeBtn">
         <div class="brand-logo">MC</div>
         <div style="min-width:0;">
-          <div class="brand-title">My class</div>
+          <div class="brand-title">MyStudy</div>
           <div class="brand-sub">Grade 4 Smart Learning Hub</div>
         </div>
       </div>
       <div class="nav-actions">
-        <button id="btnTopInstallApp" class="btn btn-outline btn-sm" type="button" title="Install My class on Mobile">&#128241; Install App</button>
+        <button id="btnTopInstallApp" class="btn btn-outline btn-sm" type="button" title="Install MyStudy on Mobile">&#128241; Install App</button>
         <button id="btnNavHome" class="btn btn-outline btn-sm hidden" type="button">Home</button>
         <button id="btnNavMcq" class="btn btn-outline btn-sm hidden" type="button">All Subjects</button>
       </div>
@@ -1293,7 +1294,7 @@
         </button>
       </div>
       <div class="app-dev-footer" id="appDevFooter" title="Tap for app details">
-        My class <span id="homeAppVersionVal">v2.6</span> &bull; Grade 4 Learning Hub &bull; <span id="homeDevMcqCount">598</span> MCQs &bull; Live Sheet Sync
+        MyStudy <span id="homeAppVersionVal">v2.6</span> &bull; Grade 4 Learning Hub &bull; <span id="homeDevMcqCount">598</span> MCQs &bull; Live Sheet Sync
       <br><strong>App designed by Haseeb Mirza +971507256801</strong>
       </div>
     </main>
@@ -1948,7 +1949,7 @@
       <div class="modal-head">
         <div>
           <h3 style="font-size:1.15rem; font-weight:800;">Google Drive &amp; Google Sheet Connection</h3>
-          <div class="brand-sub">Connected to your "My class" Google Sheet</div>
+          <div class="brand-sub">Connected to your "MyStudy" Google Sheet</div>
         </div>
         <button id="btnCloseSheetModal" class="btn btn-outline btn-sm" type="button">&times; Close</button>
       </div>
@@ -2031,7 +2032,7 @@
     <div class="modal-box" style="max-width:540px;">
       <div class="modal-head">
         <div>
-          <h3 style="font-size:1.15rem; font-weight:800;">&#128241; Install &ldquo;My class&rdquo; on Mobile</h3>
+          <h3 style="font-size:1.15rem; font-weight:800;">&#128241; Install &ldquo;MyStudy&rdquo; on Mobile</h3>
           <div class="brand-sub">Add an app icon to your phone Home Screen so you never search for the link again</div>
         </div>
         <button id="btnCloseInstallModal" class="btn btn-outline btn-sm" type="button">&times; Close</button>
@@ -2078,7 +2079,7 @@
   <div id="toast" class="toast hidden"></div>
 
   <script>
-    document.title = "My class — Grade 4 Learning Hub";
+    document.title = "MyStudy — Grade 4 Learning Hub";
     const SHEET_ID = "1_DuFq62lQMhsJNG5XXvDCzQB694p3f8oihxWtiATB98";
     const SHEET_CSV_URL = `https://docs.google.com/spreadsheets/d/${SHEET_ID}/gviz/tq?tqx=out:csv&sheet=MCQs`;
     const STORAGE_MCQS = "my_class_custom_mcqs_v1";
@@ -3642,8 +3643,8 @@
       try {
         const iconSvg = "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%232563eb'/%3E%3Cstop offset='100%25' stop-color='%230ea5e9'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='512' height='512' rx='112' fill='url(%23g)'/%3E%3Ctext x='256' y='315' font-family='Arial,sans-serif' font-size='210' font-weight='800' fill='white' text-anchor='middle'%3EMC%3C/text%3E%3C/svg%3E";
         const manifest = {
-          name: "My class — Grade 4 Learning Hub",
-          short_name: "My class",
+          name: "MyStudy — Grade 4 Learning Hub",
+          short_name: "MyStudy",
           start_url: ".",
           display: "standalone",
           background_color: "#f1f5f9",
@@ -3674,7 +3675,7 @@
       deferredInstallPrompt.prompt();
       const choice = await deferredInstallPrompt.userChoice;
       if (choice && choice.outcome === "accepted") {
-        showToast("My class installed on your device!");
+        showToast("MyStudy installed on your device!");
         $("installModal").classList.add("hidden");
       }
       deferredInstallPrompt = null;
@@ -4443,7 +4444,7 @@
 
     if ($("appDevFooter")) {
       $("appDevFooter").addEventListener("click", () => {
-        showToast(`My class ${APP_VERSION} • ${allMcqs.length} MCQs • ${IQBAL_POEMS.length} Iqbal Poems • Connected to Google Sheet`);
+        showToast(`MyStudy ${APP_VERSION} • ${allMcqs.length} MCQs • ${IQBAL_POEMS.length} Iqbal Poems • Connected to Google Sheet`);
       });
     }
 
