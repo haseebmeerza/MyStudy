@@ -1,0 +1,23 @@
+name: Apply syllabus patch
+on:
+  push:
+    branches: [main]
+    paths: ['tools/add_syllabus.py', '.github/workflows/add-syllabus.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+  pages: write
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 tools/add_syllabus.py
+      - run: |
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          git diff --quiet || git commit -am "Add Final Term syllabus to app"
+          git push
+      - run: gh api -X POST repos/$GITHUB_REPOSITORY/pages/builds || true
+        env:
+          GH_TOKEN: ${{ github.token }}
